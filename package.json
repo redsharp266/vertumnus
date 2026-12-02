@@ -1,0 +1,26 @@
+{
+  "name": "vertumnus",
+  "version": "1.0.0",
+  "description": "Vertumnus, deity of seasons, change, and plant growth",
+  "homepage": "https://github.com/redsharp266/vertumnus#readme",
+  "bugs": {
+    "url": "https://github.com/redsharp266/vertumnus/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/redsharp266/vertumnus.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "esm",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "eslint": "^10.16.0"
+  },
+  "dependencies": {
+    "yarn": "^1.22.22"
+  }
+}
